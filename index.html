@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amalia Studio: creatividad, estilo y personalidad en cada detalle.">
+  <title>Amalia Studio | Creatividad que inspira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Amalia Studio, inicio">
+      <span class="brand-mark">A<span>♡</span></span>
+      <span class="brand-name">Amalia Studio</span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Navegación principal">
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Sobre nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Un espacio para crear</p>
+        <h1>Diseñamos ideas<br>que inspiran<span class="heart">♡</span></h1>
+        <p class="hero-subtitle">Creatividad, estilo y personalidad en cada detalle.</p>
+        <a class="button button-primary" href="#servicios">Descubre más <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de herramientas creativas">
+        <div class="cloud cloud-blue"></div>
+        <div class="cloud cloud-pink"></div>
+        <div class="cloud cloud-lilac"></div>
+        <div class="creative-icons">
+          <div class="laptop"><span>♡</span></div>
+          <div class="pencil-cup"><i></i><i></i><i></i><b>♡</b></div>
+          <span class="sparkle sparkle-one">✧</span>
+          <span class="sparkle sparkle-two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="servicios">
+      <div class="section-heading">
+        <span></span><h2>Nuestros servicios <b>♡</b></h2><span></span>
+      </div>
+      <div class="service-grid">
+        <article class="service-card card-pink">
+          <div class="service-icon">✿</div>
+          <h3>Diseño creativo</h3>
+          <p>Ideas únicas y originales.</p>
+        </article>
+        <article class="service-card card-blue">
+          <div class="service-icon">▱</div>
+          <h3>Contenido digital</h3>
+          <p>Creatividad en formato digital.</p>
+        </article>
+        <article class="service-card card-lilac">
+          <div class="service-icon">☆</div>
+          <h3>Personalización</h3>
+          <p>Hazlo especial.</p>
+        </article>
+        <article class="service-card card-pink">
+          <div class="service-icon">♧</div>
+          <h3>Detalles únicos</h3>
+          <p>Pequeños grandes detalles.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="nosotros">
+      <div class="about-decoration">✧</div>
+      <p class="eyebrow">La creatividad está en los detalles</p>
+      <h2>Un poquito de magia en cada proyecto.</h2>
+      <p>En Amalia Studio creemos que cada idea merece tener su propio estilo. Creamos propuestas con mimo, personalidad y mucha creatividad.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contacto">
+      <span class="contact-heart">♡</span>
+      <div>
+        <h2>¿Hablamos?</h2>
+        <p>Estamos aquí para ayudarte.</p>
+      </div>
+      <a class="button button-primary" href="mailto:hola@amaliastudio.com">Contáctanos <span>→</span></a>
+      <span class="contact-heart">♡</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">Amalia Studio ♡</a>
+    <nav class="social-links" aria-label="Redes sociales y contacto">
+      <a href="https://www.instagram.com/amariastudio14/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.tiktok.com/@amariastudio14?_r=1&amp;_t=ZN-9C0309H5d4w" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://wa.me/34644625319" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </nav>
+    <p>© <span id="year"></span> Amalia Studio · Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".navigation");
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+    });
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>
