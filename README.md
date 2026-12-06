@@ -1,2 +1,0 @@
-# DMcorps
-si, ¿porque no?
